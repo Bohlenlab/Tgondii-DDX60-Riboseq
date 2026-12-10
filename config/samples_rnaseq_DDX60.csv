@@ -1,0 +1,17 @@
+run_id,smart_id,data_type,is_paired_end,read_end,replicate_num,test_or_control,treatment_id,sequencing_instrument,description
+14442-AF-47_S227_R1_001.fastq.gz,20250702_DDX60_CONTROL,RNA_seq,True,R1,1,control,CTRL,NovaX,Treated with 100% Ethanol
+14442-AF-47_S227_R2_001.fastq.gz,20250702_DDX60_CONTROL,RNA_seq,True,R2,1,control,CTRL,NovaX,Treated with 100% Ethanol
+14442-AF-48_S228_R1_001.fastq.gz,20250702_DDX60_IAA,RNA_seq,True,R1,1,test,IAA,NovaX,Treated with Indole-3-acetic acid
+14442-AF-48_S228_R2_001.fastq.gz,20250702_DDX60_IAA,RNA_seq,True,R2,1,test,IAA,NovaX,Treated with Indole-3-acetic acid
+14442-AF-49_S229_R1_001.fastq.gz,20250725_DDX60_CONTROL,RNA_seq,True,R1,2,control,CTRL,NovaX,Treated with 100% Ethanol
+14442-AF-49_S229_R2_001.fastq.gz,20250725_DDX60_CONTROL,RNA_seq,True,R2,2,control,CTRL,NovaX,Treated with 100% Ethanol
+14442-AF-50_S230_R1_001.fastq.gz,20250725_DDX60_IAA,RNA_seq,True,R1,2,test,IAA,NovaX,Treated with Indole-3-acetic acid
+14442-AF-50_S230_R2_001.fastq.gz,20250725_DDX60_IAA,RNA_seq,True,R2,2,test,IAA,NovaX,Treated with Indole-3-acetic acid
+14442-AF-51_S231_R1_001.fastq.gz,20250731_DDX60_CONTROL,RNA_seq,True,R1,3,control,CTRL,NovaX,Treated with 100% Ethanol
+14442-AF-51_S231_R2_001.fastq.gz,20250731_DDX60_CONTROL,RNA_seq,True,R2,3,control,CTRL,NovaX,Treated with 100% Ethanol
+14442-AF-52_S232_R1_001.fastq.gz,20250731_DDX60_IAA,RNA_seq,True,R1,3,test,IAA,NovaX,Treated with Indole-3-acetic acid
+14442-AF-52_S232_R2_001.fastq.gz,20250731_DDX60_IAA,RNA_seq,True,R2,3,test,IAA,NovaX,Treated with Indole-3-acetic acid
+14442-AF-53_S233_R1_001.fastq.gz,20250801_DDX60_CONTROL,RNA_seq,True,R1,4,control,CTRL,NovaX,Treated with 100% Ethanol
+14442-AF-53_S233_R2_001.fastq.gz,20250801_DDX60_CONTROL,RNA_seq,True,R2,4,control,CTRL,NovaX,Treated with 100% Ethanol
+14442-AF-54_S234_R1_001.fastq.gz,20250801_DDX60_IAA,RNA_seq,True,R1,4,test,IAA,NovaX,Treated with Indole-3-acetic acid
+14442-AF-54_S234_R2_001.fastq.gz,20250801_DDX60_IAA,RNA_seq,True,R2,4,test,IAA,NovaX,Treated with Indole-3-acetic acid

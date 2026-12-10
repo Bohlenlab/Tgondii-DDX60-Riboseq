@@ -1,0 +1,12 @@
+# Local analysis environment (the versions the published figures were produced with).
+# Install with:  python -m pip install -r env/requirements.txt
+python==3.12.2
+pandas==2.3.3
+numpy==2.2.6
+scipy==1.15.2
+statsmodels==0.14.6
+matplotlib==3.10.6
+pysam==0.23.3
+openpyxl==3.1.5
+python-docx==1.2.0
+scikit-learn==1.7.0

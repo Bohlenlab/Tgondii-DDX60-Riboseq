@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.Rhistory
+*.bam
+*.bai
+*.fastq.gz
+*.psites.tsv.gz
+out_*/
+figures/
