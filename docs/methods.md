@@ -80,5 +80,5 @@ Read processing and alignment: cutadapt 5.2, bowtie2 2.5.4, BBMap 39.01, samtool
 
 ## Data and code availability
 
-Raw sequencing data (ribosome profiling and RNA-seq) and processed count matrices will be deposited at NCBI GEO [TO ADD: accession]. All processing and analysis code is available at Github Bohlen Lab, which contains the cluster pipeline for both ribosome-profiling experiments, the RNA-seq processing scripts, and the analysis scripts that produce every panel of Fig. 6, Fig. 7 and their Extended Data figures.
+Raw sequencing data (ribosome profiling and RNA-seq) and processed count matrices will be deposited at NCBI GEO [TO ADD: accession]. All processing and analysis code is available at https://github.com/Bohlenlab/Tgondii-DDX60-Riboseq, which contains the cluster pipeline for both ribosome-profiling experiments, the RNA-seq processing scripts, and the analysis scripts that produce every panel of Fig. 6, Fig. 7 and their Extended Data figures.
 
